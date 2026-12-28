@@ -9,8 +9,8 @@ publish = false
 #   isideload           -> src/apple.rs only (sign-in, certificate listing, PKCS#12)
 # Everything else uses std and general-purpose crates.
 [dependencies]
-isideload = { version = "=0.5.2", default-features = false, features = ["install", "keyring-storage", "fs-storage", "tokio-mt"] }
-keyring = { version = "3.6", features = ["windows-native"] }
+isideload = { version = "=1.0.2", default-features = false, features = ["install", "keyring-storage", "fs-storage", "tokio-mt"] }
+keyring = { version = "4.2", features = ["v1"] }
 base64 = "0.22"
 serde = { version = "1", features = ["derive"] }
 serde_json = "1"
@@ -18,7 +18,7 @@ rsa = "0.9"
 x509-cert = "0.2"
 sha2 = "0.11"
 hex = "0.4"
-rootcause = "0.12"
+rootcause = "0.13"
 rustls = { version = "0.23", default-features = false, features = ["ring", "tls12", "std"] }
 tokio = { version = "1", features = ["macros", "rt-multi-thread"] }
 zeroize = { version = "1", features = ["derive"] }
